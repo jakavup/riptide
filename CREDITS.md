@@ -5,7 +5,6 @@ Riptide is built on other people's work. The full license texts and notices are 
 
 ## Built on
 
-- [Kerosene](https://github.com/ACDevkit/Kerosene) 0.14.5-alpha by ACDevkit and the Kerosene contributors (MIT)
 - [ViceHook](https://github.com/0x000NULL/vicehook) (MIT), with [MinHook](https://github.com/TsudaKageyu/minhook) (BSD 2-Clause)
 - [SafetyHook](https://github.com/cursey/safetyhook) by cursey (Boost), with Zydis and Zycore (MIT)
 - [bcpack-rs](https://github.com/Ahmet-Dedeler/bcpack-rs) by Ahmet Dedeler (MIT) and Microsoft [silicon-rans](https://github.com/microsoft/silicon-rans) (MIT)
@@ -28,5 +27,3 @@ Riptide is built on other people's work. The full license texts and notices are 
 - [VISE](https://github.com/letilav0/VISE) by letilav0, [gta6-mod-sdk](https://github.com/KillianG/gta6-mod-sdk) by KillianG, [gta6master](https://github.com/oakboat/gta6master) by oakboat, [first-person-native](https://github.com/ChuangHoward902/first-person-native) by ChuangHoward902 (all MIT)
 - [worldsmith](https://github.com/worldsmithh/WorldSmithTrainerVI), [protagonist-swap-mod](https://github.com/Sweet-Victory/protagonist-swap-mod), [VIper](https://github.com/viper-community/viper) and [VIper Manual Transmission](https://github.com/viper-mods/mod-manual-transmission), [bbc-mods](https://github.com/fxceless/bbc-mods), [ps5-gta6-weather](https://github.com/lowbit/ps5-gta6-weather), [larp-weather-fix](https://github.com/sov87/larp-weather-fix) (GPL-3.0, research only, no code included)
 - SixNG by holdmysocks, OpenVI by TheoBIET, VI-Patch by ZiZc3, TaPiOn- and idarius
-
-Everyone who contributed to Kerosene is listed in [its credits](https://github.com/ACDevkit/Kerosene).

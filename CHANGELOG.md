@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.54.1
+
+- **Floating Guns**: much lighter on the game, and they ease off by themselves if the frame rate drops.
+
 ## 0.54.0
 
 - **Floating Guns** (Sandbox): up to 30 guns float around you and shoot everything near you they have a clear shot at.

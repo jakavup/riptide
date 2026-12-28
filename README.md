@@ -15,7 +15,7 @@ Offline only. It does nothing online, and it doesn't come with the game: you nee
 4. Start the game and press **F4**. On a controller: **RB + D-pad left**.
 
 Windows may warn you the first time, because the file isn't signed: **More info**, then **Run anyway**.
-If you have `Kerosene.asi` in your `mods` folder, take it out. Only one of the two can run.
+If another menu's `.asi` is in your `mods` folder, take it out. Two at once clash.
 
 ## Updates
 
@@ -47,8 +47,7 @@ It only talks to GitHub and only asks for the newest version. It doesn't send an
 
 ## Credits
 
-Riptide is a fork of [Kerosene](https://github.com/ACDevkit/Kerosene) by ACDevkit and its contributors, and runs on
-[ViceHook](https://github.com/0x000NULL/vicehook). Everyone else is in [CREDITS.md](CREDITS.md).
+Riptide runs on [ViceHook](https://github.com/0x000NULL/vicehook). Everyone else is in [CREDITS.md](CREDITS.md), and the copyright notice is in [LICENSE](LICENSE).
 
 Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto is their trademark. No game
 files are included.
