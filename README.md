@@ -30,15 +30,15 @@ It only talks to GitHub and only asks for the newest version. It doesn't send an
 
 ## What's in it
 
-- **Player**: fly, noclip, god mode, body shape, animations, dances, voice lines
+- **Player**: fly, noclip, god mode, body shape, animations, dances
 - **Vehicles**: spawner, paint and parts, Auto Get In, Horn Boost, wall driving
 - **Weapons**: Full Kit, fire rate, sticky bombs on anyone or anything
 - **World**: weather, time, gravity, traffic and NPC speed
-- **Sandbox**: Superhero, Supersize, Time Stop, Rewind, Airstrike, Nuke, tornado, black hole
-- **Car monsters**: Titan, snake, spider, crab and sandworm, played by you or on their own
-- **Mandy**: an army of her, with a page of its own
+- **Sandbox**: Floating Guns, Superhero, Supersize, Time Stop, Rewind, Airstrike, Nuke, tornado, black hole
+- **Car monsters**: Titan, snake, spider, crab, sandworm and frog, played by you or on their own, made of cars or of giant Jasons, Lucias or Mandys
+- **Mandy**, **Jason** and **Lucia**: an army of each, with a page of their own
 - **Bodyguards**, **Spooner** object editor, **Model Changer** and **Wardrobe**
-- Black and white moving themes, hotkeys for almost everything, 11 languages
+- Moving themes, black and white or deep blue, hotkeys for almost everything, 11 languages
 
 ## If something goes wrong
 
